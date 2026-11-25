@@ -622,7 +622,15 @@
                 "warranty": "6 Months",
                 "image": "/mechnova/products/gasoline-water-pump/MWP3X3SA.webp",
                 "specifications": "Pump type: Self-priming\nMaximum power: 7.0 HP, 4-stroke\nStarting system: Recoil\nMaximum pumping capacity: 55,000 liters per hour\nSuction diameter: 3 inches\nDischarge diameter: 3 inches\nTotal lift: 28 Meters\nSuction height: 8 Meters\nFuel tank size: 3.6 Liters"
-            }
+            },
+            {
+                "code": "MWP2X2SAi",
+                "name": "GASOLINE WATER PUMP",
+                "id": "3",
+                "warranty": "6 Months",
+                "image": "/mechnova/products/gasoline-water-pump/MWP2X2SAi.webp",
+                "specifications": "Model: MWP2X2SAi\nInlet / Outlet Diameter: 50 mm (2 inch)\nStarting System: Recoil\nPower: 7.0 HP\nEngine Displacement: 212 cc\nMaximum Lift: 28 m\nSuction Height: 8 m\nMaximum Flow Rate: 30 m³/h (30,000 litres per hour)\nNumber of Rotors: 1\nFuel Tank Capacity: 3 L\nOil Capacity: 0.6 L\nProduct Dimensions (L × W × H): 48.5 × 38.5 × 41 cm\nNet Weight: 22 kg"
+                }
             
           
         ]
