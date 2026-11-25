@@ -91,7 +91,7 @@ const products = [
       {/* TOP IMAGE BANNER */}
       <section className="relative min-h-[300px] overflow-hidden border-b border-[#36B5F5]/50 md:min-h-[330px]">
         <Image
-          src="/mechnova/banner/Landscaping.webp"
+          src="/footer-img.webp"
           alt="Mechnova Agricultural Machinery"
           fill
           priority
