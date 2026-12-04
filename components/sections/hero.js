@@ -1,3 +1,4 @@
+
 import HeroSlider from "./HeroSlider";
 import Link from "next/link";
 import { useTranslation } from "@/lib/useTranslation";
@@ -9,7 +10,7 @@ function Hero() {
   return (
     <section className="relative w-full overflow-hidden bg-white">
 
-      {/* ================= BACKGROUND ================= */}
+      {/* BACKGROUND */}
       <div className="absolute inset-0 pointer-events-none">
         <div className="absolute -top-40 -left-40 w-[500px] h-[500px] rounded-full bg-blue-100/50 blur-[100px]" />
         <div className="absolute top-[45%] -right-40 w-[500px] h-[500px] rounded-full bg-cyan-100/40 blur-[110px]" />
@@ -24,20 +25,20 @@ function Hero() {
         />
       </div>
 
-      {/* ================= SLIDER ================= */}
+      {/* SLIDER */}
       <div className="relative z-10">
         <HeroSlider />
       </div>
 
-      {/* ================= HERO CONTENT ================= */}
-      <div className="relative z-10 max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 pt-16 pb-24">
-        <div className="grid lg:grid-cols-2 gap-14 lg:gap-20 items-center">
+      {/* HERO CONTENT */}
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-5 lg:px-8 pt-8 sm:pt-10 md:pt-12 lg:pt-14 pb-10 sm:pb-12 md:pb-14 lg:pb-16">
+        <div className="grid lg:grid-cols-2 gap-7 sm:gap-9 md:gap-10 lg:gap-12 items-center">
 
-          {/* ================= LEFT CONTENT ================= */}
+          {/* LEFT CONTENT */}
           <div className="text-center lg:text-left">
 
             {/* Badge */}
-            <div className="inline-flex items-center gap-2 px-4 py-2 mb-6 rounded-full bg-blue-50 border border-blue-100">
+            <div className="inline-flex items-center gap-2 px-3 py-1.5 mb-3 sm:mb-4 rounded-full bg-blue-50 border border-blue-100">
               <span className="relative flex h-2.5 w-2.5">
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#0072ce] opacity-50" />
                 <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-[#0072ce]" />
@@ -48,34 +49,34 @@ function Hero() {
               </span>
             </div>
 
-           <h1 className="text-3xl sm:text-4xl md:text-5xl xl:text-6xl font-bold text-gray-950 leading-[1.08] tracking-tight">
-            <span className="block">
-              <span className="text-[#0072ce]">Mechnova</span>
-            </span>
+            <h1 className="text-3xl sm:text-4xl md:text-5xl xl:text-6xl font-bold text-gray-950 leading-[1.08] tracking-tight">
+              <span className="block">
+                <span className="text-[#0072ce]">Mechnova</span>
+              </span>
 
-            <span className="block mt-2">
-              {t("home.welcome")}
-            </span>
-          </h1>
+              <span className="block mt-1 sm:mt-2">
+                {t("home.welcome")}
+              </span>
+            </h1>
 
             {/* Accent */}
-            <div className="flex items-center justify-center lg:justify-start gap-2 mt-7 mb-6">
+            <div className="flex items-center justify-center lg:justify-start gap-2 mt-4 sm:mt-5 mb-3 sm:mb-4">
               <span className="w-14 h-1 rounded-full bg-[#0072ce]" />
               <span className="w-3 h-1 rounded-full bg-cyan-400" />
               <span className="w-2 h-1 rounded-full bg-gray-300" />
             </div>
 
             {/* Description */}
-            <p className="max-w-xl mx-auto lg:mx-0 text-base md:text-lg leading-8 text-gray-600">
+            <p className="max-w-xl mx-auto lg:mx-0 text-sm sm:text-base md:text-lg leading-6 sm:leading-7 text-gray-600">
               {t("home.heroDescription")}
             </p>
 
             {/* CTA */}
-            <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start mt-9">
+            <div className="flex flex-col sm:flex-row gap-2.5 sm:gap-3 justify-center lg:justify-start mt-5 sm:mt-6">
 
               <Link
                 href="/dealer"
-                className="group inline-flex items-center justify-center gap-3 px-7 py-4 rounded-2xl bg-[#0072ce] text-white font-bold shadow-[0_12px_30px_rgba(0,114,206,0.25)] hover:bg-[#005fae] hover:shadow-[0_18px_40px_rgba(0,114,206,0.32)] hover:-translate-y-1 transition-all duration-300"
+                className="group inline-flex items-center justify-center gap-3 px-6 py-3 sm:px-7 sm:py-3.5 rounded-2xl bg-[#0072ce] text-white font-bold shadow-[0_12px_30px_rgba(0,114,206,0.25)] hover:bg-[#005fae] hover:shadow-[0_18px_40px_rgba(0,114,206,0.32)] hover:-translate-y-1 transition-all duration-300"
               >
                 Get Started
                 <ArrowRight className="w-5 h-5 transition-transform duration-300 group-hover:translate-x-1" />
@@ -83,7 +84,7 @@ function Hero() {
 
               <button
                 onClick={() => window.open("https://www.youtube.com/watch?v=a30H8pk1cOg", "_blank")}
-                className="group inline-flex items-center justify-center gap-3 px-7 py-4 rounded-2xl border-2 border-gray-200 bg-white text-gray-800 font-bold shadow-sm hover:border-[#0072ce] hover:text-[#0072ce] hover:-translate-y-1 transition-all duration-300"
+                className="group inline-flex items-center justify-center gap-3 px-6 py-3 sm:px-7 sm:py-3.5 rounded-2xl border-2 border-gray-200 bg-white text-gray-800 font-bold shadow-sm hover:border-[#0072ce] hover:text-[#0072ce] hover:-translate-y-1 transition-all duration-300"
               >
                 <span className="flex items-center justify-center w-9 h-9 rounded-full bg-blue-50 text-[#0072ce] group-hover:bg-[#0072ce] group-hover:text-white transition-all">
                   <Play className="w-4 h-4 fill-current ml-0.5" />
@@ -95,7 +96,7 @@ function Hero() {
             </div>
 
             {/* Trust Items */}
-            <div className="flex flex-wrap justify-center lg:justify-start gap-x-7 gap-y-4 mt-10">
+            <div className="flex flex-wrap justify-center lg:justify-start gap-x-5 sm:gap-x-7 gap-y-2 sm:gap-y-3 mt-5 sm:mt-6">
 
               <div className="flex items-center gap-2 text-sm text-gray-600">
                 <ShieldCheck className="w-5 h-5 text-[#0072ce]" />
@@ -115,7 +116,7 @@ function Hero() {
             </div>
           </div>
 
-          {/* ================= RIGHT VIDEO ================= */}
+          {/* RIGHT VIDEO */}
           <div className="relative flex justify-center lg:justify-end">
 
             {/* Decorative Circle */}
@@ -168,8 +169,8 @@ function Hero() {
 
               </div>
 
-              {/* Floating Performance Card - Hidden on Mobile */}
-              <div className="hidden sm:flex absolute -bottom-8 -left-6 sm:-left-10 bg-white rounded-2xl px-5 py-4 shadow-[0_20px_50px_rgba(0,0,0,0.15)] border border-gray-100 items-center gap-4">
+              {/* Floating Performance Card */}
+              <div className="hidden sm:flex absolute -bottom-6 -left-6 sm:-left-8 bg-white rounded-2xl px-4 py-3 shadow-[0_20px_50px_rgba(0,0,0,0.15)] border border-gray-100 items-center gap-3">
 
                 <div className="w-11 h-11 rounded-xl bg-blue-50 flex items-center justify-center text-[#0072ce]">
                   <Zap className="w-5 h-5" />
@@ -187,8 +188,8 @@ function Hero() {
 
               </div>
 
-              {/* Floating Number - Hidden on Mobile */}
-              <div className="hidden sm:flex absolute -top-7 -left-7 sm:-left-12 w-20 h-20 rounded-2xl bg-[#0072ce] text-white flex-col items-center justify-center shadow-xl rotate-[-8deg]">
+              {/* Floating Number */}
+              <div className="hidden sm:flex absolute -top-7 -left-7 sm:-left-10 w-20 h-20 rounded-2xl bg-[#0072ce] text-white flex-col items-center justify-center shadow-xl rotate-[-8deg]">
 
                 <span className="text-2xl font-bold">
                   01
@@ -210,14 +211,7 @@ function Hero() {
       <div className="absolute bottom-0 left-0 right-0 h-10 bg-gradient-to-t from-gray-50/70 to-transparent pointer-events-none" />
 
     </section>
-
-
   );
 }
 
 export default Hero;
-
-
-
-
-
