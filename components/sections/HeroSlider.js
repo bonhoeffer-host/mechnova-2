@@ -1,7 +1,9 @@
+
 "use client";
-import { useEffect, useRef } from "react";
-import Image from "next/image";
-import { useTranslation } from '@/lib/useTranslation';
+
+import { useEffect, useState } from "react";
+import Link from "next/link";
+import { useTranslation } from "@/lib/useTranslation";
 
 const EnglishImages = [
   "/mechnova/banner/english-website-banner1.webp",
@@ -26,62 +28,110 @@ const DefaultImages = [
 
 export default function HeroSlider() {
   const { locale } = useTranslation();
-  const sliderRef = useRef(null);
-  const indexRef = useRef(0);
 
-  // Select images based on locale
-  let selectedImages;
-  if (locale === 'en') selectedImages = EnglishImages;
-  else if (locale === 'hi') selectedImages = HindiImages;
-  else selectedImages = DefaultImages;
+  const selectedImages =
+    locale === "en"
+      ? EnglishImages
+      : locale === "hi"
+      ? HindiImages
+      : DefaultImages;
 
-  // Duplicate images for infinite effect
-  const infiniteImages = [...selectedImages, ...selectedImages, ...selectedImages, ...selectedImages];
-  const total = infiniteImages.length;
-  const visibleCount = selectedImages.length;
+  const [currentIndex, setCurrentIndex] = useState(0);
+  const [transitionEnabled, setTransitionEnabled] = useState(true);
 
+  // Duplicate first image for infinite loop
+  const infiniteImages = [
+    ...selectedImages,
+    selectedImages[0],
+  ];
+
+  // Reset slider when language changes
   useEffect(() => {
-    if (!sliderRef.current) return;
-    // Start at the first set
-    sliderRef.current.scrollLeft = sliderRef.current.offsetWidth * visibleCount;
-    indexRef.current = visibleCount;
-    const interval = setInterval(() => {
-      if (!sliderRef.current) return;
-      indexRef.current++;
-      sliderRef.current.scrollTo({
-        left: sliderRef.current.offsetWidth * indexRef.current,
-        behavior: "smooth"
+    setTransitionEnabled(false);
+    setCurrentIndex(0);
+
+    const frame = requestAnimationFrame(() => {
+      requestAnimationFrame(() => {
+        setTransitionEnabled(true);
       });
-      // If at the end, reset to the middle set instantly
-      if (indexRef.current === total - visibleCount) {
-        setTimeout(() => {
-          if (!sliderRef.current) return;
-          sliderRef.current.scrollTo({
-            left: sliderRef.current.offsetWidth * visibleCount,
-            behavior: "auto"
-          });
-          indexRef.current = visibleCount;
-        }, 300);
-      }
-    }, 3000);
+    });
+
+    return () => cancelAnimationFrame(frame);
+  }, [locale]);
+
+  // Automatic forward sliding
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setCurrentIndex((prev) => prev + 1);
+    }, 4000);
+
     return () => clearInterval(interval);
-  }, [selectedImages, visibleCount, total]);
+  }, [locale]);
+
+  // Seamless infinite loop
+  const handleTransitionEnd = () => {
+    if (currentIndex === selectedImages.length) {
+      setTransitionEnabled(false);
+      setCurrentIndex(0);
+
+      requestAnimationFrame(() => {
+        requestAnimationFrame(() => {
+          setTransitionEnabled(true);
+        });
+      });
+    }
+  };
 
   return (
-    <div
-      ref={sliderRef}
-      className="w-full flex overflow-x-auto scroll-smooth snap-x snap-mandatory [&::-webkit-scrollbar]:hidden"
-      style={{ scrollbarWidth: "none", msOverflowStyle: "none" }}
-    >
-      {infiniteImages.map((src, i) => (
-        <div key={i} className="min-w-full w-full flex-shrink-0 relative snap-center">
-          <img
-            src={src}
-            alt={`Hero Slide ${(i % visibleCount) + 1}`}
-            className="w-full h-auto block object-cover"
-          />
-        </div>
-      ))}
-    </div>
+    <section className="relative w-full overflow-hidden bg-white">
+
+      {/* SLIDER */}
+      <div
+        className="flex w-full"
+        onTransitionEnd={handleTransitionEnd}
+        style={{
+          transform: `translate3d(-${currentIndex * 100}%, 0, 0)`,
+          transition: transitionEnabled
+            ? "transform 900ms cubic-bezier(0.22, 1, 0.36, 1)"
+            : "none",
+        }}
+      >
+        {infiniteImages.map((src, index) => {
+          const image = (
+            <img
+              src={src}
+              alt={`Mechnova Banner ${
+                (index % selectedImages.length) + 1
+              }`}
+              className="block h-auto w-full object-contain"
+              draggable="false"
+              loading={index === 0 ? "eager" : "lazy"}
+            />
+          );
+
+          return (
+            <div
+              key={`${locale}-${index}`}
+              className="relative w-full min-w-full shrink-0"
+            >
+              {/* ONLY SECOND BANNER IS CLICKABLE */}
+              {index === 1 ? (
+                <Link
+                  href="/products"
+                  className="block w-full cursor-pointer"
+                  aria-label="Explore Mechnova Products"
+                >
+                  {image}
+                </Link>
+              ) : (
+                image
+              )}
+
+            </div>
+          );
+        })}
+      </div>
+
+    </section>
   );
 }
