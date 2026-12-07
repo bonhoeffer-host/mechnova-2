@@ -5,16 +5,17 @@
     "urgentInquiry": "તાત્કાલિક પૂછપરછ માટે, અમારો સંપર્ક કરો",
     "switchLanguage": "English"
   },
-  "header": {
-    "home": "હોમ",
-    "about": "અમારા વિશે",
-    "products": "ઉત્પાદનો",
-    "contact": "સંપર્ક કરો",
-    "dealer": "ડિલર બનો",
-    "gallery": "ગેલરી",
-    "becomeMember": "સભ્ય બનો",
-    "blog": "બ્લૉગ"
-  },
+"header": {
+  "home": "હોમ",
+  "about": "અમારા વિશે",
+  "products": "ઉત્પાદનો",
+  "contact": "સંપર્ક કરો",
+  "dealer": "ડિલર બનો",
+  "gallery": "ગેલરી",
+  "events": "ઇવેન્ટ્સ",
+  "becomeMember": "સભ્ય બનો",
+  "blog": "બ્લૉગ"
+},
   "footer": {
     "quickLinks": "ઝડપી લિંક્સ",
     "contact": "સંપર્ક",

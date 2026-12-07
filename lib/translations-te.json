@@ -5,16 +5,17 @@
     "urgentInquiry": "తక్షణ విచారణల కోసం, మాకు సంప్రదించండి",
     "switchLanguage": "Español"
   },
-  "header": {
-    "home": "హోమ్",
-    "about": "గురించి",
-    "products": "ఉత్పత్తులు",
-    "contact": "సంప్రదించండి",
-    "dealer": "డీలర్ అవ్వండి",
-    "gallery": "గ్యాలరీ",
-    "becomeMember": "సభ్యుడు అవ్వండి",
-    "blog": "బ్లాగ్"
-  },
+"header": {
+  "home": "హోమ్",
+  "about": "గురించి",
+  "products": "ఉత్పత్తులు",
+  "contact": "సంప్రదించండి",
+  "dealer": "డీలర్ అవ్వండి",
+  "gallery": "గ్యాలరీ",
+  "events": "ఈవెంట్‌లు",
+  "becomeMember": "సభ్యుడు అవ్వండి",
+  "blog": "బ్లాగ్"
+},
   "footer": {
     "quickLinks": "త్వరిత లింకులు",
     "contact": "సంప్రదించండి",

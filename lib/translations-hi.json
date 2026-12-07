@@ -5,16 +5,17 @@
     "urgentInquiry": "तत्काल पूछताछ के लिए, हमसे संपर्क करें",
     "switchLanguage": "English"
   },
-  "header": {
-    "home": "होम",
-    "about": "हमारे बारे में",
-    "products": "उत्पाद",
-    "contact": "संपर्क करें",
-    "dealer": "डीलर बनें",
-    "gallery": "गैलरी",
-    "becomeMember": "सदस्य बनें",
-    "blog": "ब्लॉग"
-  },
+"header": {
+  "home": "होम",
+  "about": "हमारे बारे में",
+  "products": "उत्पाद",
+  "contact": "संपर्क करें",
+  "dealer": "डीलर बनें",
+  "gallery": "गैलरी",
+  "events": "इवेंट्स",
+  "becomeMember": "सदस्य बनें",
+  "blog": "ब्लॉग"
+},
   "footer": {
     "quickLinks": "त्वरित लिंक",
     "contact": "संपर्क",

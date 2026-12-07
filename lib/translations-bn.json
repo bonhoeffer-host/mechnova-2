@@ -6,15 +6,16 @@
     "switchLanguage": "Español"
   },
   "header": {
-    "home": "হোম",
-    "about": "আমাদের সম্পর্কে",
-    "products": "পণ্যসমূহ",
-    "contact": "যোগাযোগ",
-    "dealer": "ডিলার হন",
-    "gallery": "গ্যালারি",
-    "becomeMember": "সদস্য হন",
-    "blog": "ব্লগ"
-  },
+  "home": "হোম",
+  "about": "আমাদের সম্পর্কে",
+  "products": "পণ্যসমূহ",
+  "contact": "যোগাযোগ",
+  "dealer": "ডিলার হন",
+  "gallery": "গ্যালারি",
+  "events": "ইভেন্টসমূহ",
+  "becomeMember": "সদস্য হন",
+  "blog": "ব্লগ"
+},
   "footer": {
     "quickLinks": "দ্রুত লিংক",
     "contact": "যোগাযোগ",

@@ -1,4 +1,3 @@
-
 import HeroSlider from "./HeroSlider";
 import Link from "next/link";
 import { useTranslation } from "@/lib/useTranslation";
@@ -6,6 +5,8 @@ import { ArrowRight, Play, ShieldCheck, Zap, Award } from "lucide-react";
 
 function Hero() {
   const { t } = useTranslation();
+
+  const videoUrl = "https://www.youtube.com/watch?v=a30H8pk1cOg";
 
   return (
     <section className="relative w-full overflow-hidden bg-white">
@@ -31,25 +32,27 @@ function Hero() {
       </div>
 
       {/* HERO CONTENT */}
-      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-5 lg:px-8 pt-8 sm:pt-10 md:pt-12 lg:pt-14 pb-10 sm:pb-12 md:pb-14 lg:pb-16">
-        <div className="grid lg:grid-cols-2 gap-7 sm:gap-9 md:gap-10 lg:gap-12 items-center">
+      <div className="relative z-10 max-w-7xl mx-auto px-3 sm:px-5 lg:px-8 pt-5 sm:pt-8 md:pt-12 lg:pt-14 pb-7 sm:pb-10 md:pb-14 lg:pb-16">
+
+        <div className="grid lg:grid-cols-2 gap-5 sm:gap-8 md:gap-10 lg:gap-12 items-center">
 
           {/* LEFT CONTENT */}
           <div className="text-center lg:text-left">
 
-            {/* Badge */}
-            <div className="inline-flex items-center gap-2 px-3 py-1.5 mb-3 sm:mb-4 rounded-full bg-blue-50 border border-blue-100">
-              <span className="relative flex h-2.5 w-2.5">
+            {/* BADGE */}
+            <div className="inline-flex items-center gap-1.5 px-2.5 py-1 sm:px-3 sm:py-1.5 mb-2 sm:mb-4 rounded-full bg-blue-50 border border-blue-100">
+              <span className="relative flex h-2 w-2">
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#0072ce] opacity-50" />
-                <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-[#0072ce]" />
+                <span className="relative inline-flex rounded-full h-2 w-2 bg-[#0072ce]" />
               </span>
 
-              <span className="text-xs sm:text-sm font-bold tracking-wider text-[#0072ce] uppercase">
+              <span className="text-[10px] sm:text-sm font-bold tracking-wider text-[#0072ce] uppercase">
                 Powering Progress
               </span>
             </div>
 
-            <h1 className="text-3xl sm:text-4xl md:text-5xl xl:text-6xl font-bold text-gray-950 leading-[1.08] tracking-tight">
+            {/* HEADING */}
+            <h1 className="text-[25px] leading-[1.15] sm:text-3xl sm:leading-tight md:text-5xl xl:text-6xl font-bold text-gray-950 tracking-tight">
               <span className="block">
                 <span className="text-[#0072ce]">Mechnova</span>
               </span>
@@ -59,57 +62,56 @@ function Hero() {
               </span>
             </h1>
 
-            {/* Accent */}
-            <div className="flex items-center justify-center lg:justify-start gap-2 mt-4 sm:mt-5 mb-3 sm:mb-4">
-              <span className="w-14 h-1 rounded-full bg-[#0072ce]" />
-              <span className="w-3 h-1 rounded-full bg-cyan-400" />
+            {/* ACCENT */}
+            <div className="flex items-center justify-center lg:justify-start gap-1.5 mt-3 sm:mt-5 mb-2.5 sm:mb-4">
+              <span className="w-10 sm:w-14 h-1 rounded-full bg-[#0072ce]" />
+              <span className="w-2.5 sm:w-3 h-1 rounded-full bg-cyan-400" />
               <span className="w-2 h-1 rounded-full bg-gray-300" />
             </div>
 
-            {/* Description */}
-            <p className="max-w-xl mx-auto lg:mx-0 text-sm sm:text-base md:text-lg leading-6 sm:leading-7 text-gray-600">
+            {/* DESCRIPTION */}
+            <p className="max-w-xl mx-auto lg:mx-0 text-[12px] leading-[1.6] sm:text-sm sm:leading-6 md:text-lg md:leading-7 text-gray-600">
               {t("home.heroDescription")}
             </p>
 
             {/* CTA */}
-            <div className="flex flex-col sm:flex-row gap-2.5 sm:gap-3 justify-center lg:justify-start mt-5 sm:mt-6">
+            <div className="flex flex-col sm:flex-row gap-2 sm:gap-3 justify-center lg:justify-start mt-4 sm:mt-6">
 
               <Link
                 href="/dealer"
-                className="group inline-flex items-center justify-center gap-3 px-6 py-3 sm:px-7 sm:py-3.5 rounded-2xl bg-[#0072ce] text-white font-bold shadow-[0_12px_30px_rgba(0,114,206,0.25)] hover:bg-[#005fae] hover:shadow-[0_18px_40px_rgba(0,114,206,0.32)] hover:-translate-y-1 transition-all duration-300"
+                className="group inline-flex items-center justify-center gap-2 px-5 py-2.5 sm:px-7 sm:py-3.5 rounded-xl sm:rounded-2xl bg-[#0072ce] text-white text-xs sm:text-base font-bold shadow-[0_12px_30px_rgba(0,114,206,0.25)] hover:bg-[#005fae] hover:shadow-[0_18px_40px_rgba(0,114,206,0.32)] hover:-translate-y-1 transition-all duration-300"
               >
                 Get Started
-                <ArrowRight className="w-5 h-5 transition-transform duration-300 group-hover:translate-x-1" />
+                <ArrowRight className="w-4 h-4 sm:w-5 sm:h-5 transition-transform duration-300 group-hover:translate-x-1" />
               </Link>
 
               <button
-                onClick={() => window.open("https://www.youtube.com/watch?v=a30H8pk1cOg", "_blank")}
-                className="group inline-flex items-center justify-center gap-3 px-6 py-3 sm:px-7 sm:py-3.5 rounded-2xl border-2 border-gray-200 bg-white text-gray-800 font-bold shadow-sm hover:border-[#0072ce] hover:text-[#0072ce] hover:-translate-y-1 transition-all duration-300"
+                onClick={() => window.open(videoUrl, "_blank")}
+                className="group inline-flex items-center justify-center gap-2 px-5 py-2.5 sm:px-7 sm:py-3.5 rounded-xl sm:rounded-2xl border-2 border-gray-200 bg-white text-gray-800 text-xs sm:text-base font-bold shadow-sm hover:border-[#0072ce] hover:text-[#0072ce] hover:-translate-y-1 transition-all duration-300"
               >
-                <span className="flex items-center justify-center w-9 h-9 rounded-full bg-blue-50 text-[#0072ce] group-hover:bg-[#0072ce] group-hover:text-white transition-all">
-                  <Play className="w-4 h-4 fill-current ml-0.5" />
+                <span className="flex items-center justify-center w-7 h-7 sm:w-9 sm:h-9 rounded-full bg-blue-50 text-[#0072ce] group-hover:bg-[#0072ce] group-hover:text-white transition-all">
+                  <Play className="w-3 h-3 sm:w-4 sm:h-4 fill-current ml-0.5" />
                 </span>
-
                 Watch Video
               </button>
 
             </div>
 
-            {/* Trust Items */}
-            <div className="flex flex-wrap justify-center lg:justify-start gap-x-5 sm:gap-x-7 gap-y-2 sm:gap-y-3 mt-5 sm:mt-6">
+            {/* TRUST ITEMS */}
+            <div className="flex flex-wrap justify-center lg:justify-start gap-x-3 sm:gap-x-7 gap-y-2 mt-4 sm:mt-6">
 
-              <div className="flex items-center gap-2 text-sm text-gray-600">
-                <ShieldCheck className="w-5 h-5 text-[#0072ce]" />
+              <div className="flex items-center gap-1.5 text-[11px] sm:text-sm text-gray-600">
+                <ShieldCheck className="w-4 h-4 sm:w-5 sm:h-5 text-[#0072ce]" />
                 <span>Reliable</span>
               </div>
 
-              <div className="flex items-center gap-2 text-sm text-gray-600">
-                <Zap className="w-5 h-5 text-[#0072ce]" />
+              <div className="flex items-center gap-1.5 text-[11px] sm:text-sm text-gray-600">
+                <Zap className="w-4 h-4 sm:w-5 sm:h-5 text-[#0072ce]" />
                 <span>Powerful</span>
               </div>
 
-              <div className="flex items-center gap-2 text-sm text-gray-600">
-                <Award className="w-5 h-5 text-[#0072ce]" />
+              <div className="flex items-center gap-1.5 text-[11px] sm:text-sm text-gray-600">
+                <Award className="w-4 h-4 sm:w-5 sm:h-5 text-[#0072ce]" />
                 <span>Trusted Quality</span>
               </div>
 
@@ -117,19 +119,19 @@ function Hero() {
           </div>
 
           {/* RIGHT VIDEO */}
-          <div className="relative flex justify-center lg:justify-end">
+          <div className="relative flex justify-center lg:justify-end mt-2 sm:mt-0">
 
-            {/* Decorative Circle */}
-            <div className="absolute -top-12 -right-8 w-28 h-28 rounded-full border-[18px] border-blue-100 opacity-70" />
+            {/* DECORATIVE CIRCLE */}
+            <div className="absolute -top-8 -right-4 sm:-top-12 sm:-right-8 w-20 h-20 sm:w-28 sm:h-28 rounded-full border-[12px] sm:border-[18px] border-blue-100 opacity-70" />
 
-            {/* Video Wrapper */}
+            {/* VIDEO WRAPPER */}
             <div className="relative w-full max-w-[540px]">
 
-              {/* Blue Back Frame */}
-              <div className="absolute -inset-3 rounded-[34px] bg-gradient-to-br from-[#0072ce] to-cyan-400 opacity-20 blur-sm" />
+              {/* BLUE BACK FRAME */}
+              <div className="absolute -inset-1.5 sm:-inset-3 rounded-2xl sm:rounded-[34px] bg-gradient-to-br from-[#0072ce] to-cyan-400 opacity-20 blur-sm" />
 
-              {/* Video */}
-              <div className="relative overflow-hidden rounded-[30px] bg-gray-900 border border-white shadow-[0_30px_80px_rgba(0,70,140,0.25)] group">
+              {/* VIDEO */}
+              <div className="relative overflow-hidden rounded-2xl sm:rounded-[30px] bg-gray-900 border border-white shadow-[0_20px_50px_rgba(0,70,140,0.20)] sm:shadow-[0_30px_80px_rgba(0,70,140,0.25)] group">
 
                 <video
                   className="w-full aspect-[4/3] object-cover transition-transform duration-700 group-hover:scale-[1.04]"
@@ -142,34 +144,33 @@ function Hero() {
                   Your browser does not support the video tag.
                 </video>
 
-                {/* Overlay */}
+                {/* OVERLAY */}
                 <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-black/10" />
 
-                {/* Play Button */}
+                {/* PLAY BUTTON */}
                 <button
-                  onClick={() => window.open("https://www.youtube.com/watch?v=a30H8pk1cOg", "_blank")}
-                  className="absolute inset-0 m-auto w-20 h-20 rounded-full bg-white/90 backdrop-blur flex items-center justify-center text-[#0072ce] shadow-2xl hover:bg-white hover:scale-110 transition-all duration-300"
+                  onClick={() => window.open(videoUrl, "_blank")}
+                  className="absolute inset-0 m-auto w-12 h-12 sm:w-20 sm:h-20 rounded-full bg-white/90 backdrop-blur flex items-center justify-center text-[#0072ce] shadow-2xl hover:bg-white hover:scale-110 transition-all duration-300"
                   aria-label="Watch video"
                 >
-                  <Play className="w-8 h-8 fill-current ml-1" />
+                  <Play className="w-5 h-5 sm:w-8 sm:h-8 fill-current ml-1" />
                 </button>
 
-                {/* Video Labels */}
-                <div className="absolute bottom-5 left-5 right-5 flex items-center justify-between">
+                {/* VIDEO LABELS */}
+                <div className="absolute bottom-2.5 left-2.5 right-2.5 sm:bottom-5 sm:left-5 sm:right-5 flex items-center justify-between">
 
-                  <div className="px-4 py-2 rounded-full bg-black/40 backdrop-blur-md border border-white/20 text-white text-xs font-semibold">
+                  <div className="px-2.5 py-1.5 sm:px-4 sm:py-2 rounded-full bg-black/40 backdrop-blur-md border border-white/20 text-white text-[9px] sm:text-xs font-semibold">
                     MECHNOVA MACHINES
                   </div>
 
-                  <div className="px-4 py-2 rounded-full bg-white/90 text-[#0072ce] text-xs font-bold">
+                  <div className="px-2.5 py-1.5 sm:px-4 sm:py-2 rounded-full bg-white/90 text-[#0072ce] text-[9px] sm:text-xs font-bold">
                     WATCH
                   </div>
 
                 </div>
-
               </div>
 
-              {/* Floating Performance Card */}
+              {/* FLOATING PERFORMANCE CARD */}
               <div className="hidden sm:flex absolute -bottom-6 -left-6 sm:-left-8 bg-white rounded-2xl px-4 py-3 shadow-[0_20px_50px_rgba(0,0,0,0.15)] border border-gray-100 items-center gap-3">
 
                 <div className="w-11 h-11 rounded-xl bg-blue-50 flex items-center justify-center text-[#0072ce]">
@@ -177,24 +178,15 @@ function Hero() {
                 </div>
 
                 <div>
-                  <p className="text-xs text-gray-500">
-                    Built For
-                  </p>
-
-                  <p className="font-bold text-gray-900">
-                    Performance
-                  </p>
+                  <p className="text-xs text-gray-500">Built For</p>
+                  <p className="font-bold text-gray-900">Performance</p>
                 </div>
-
               </div>
 
-              {/* Floating Number */}
+              {/* FLOATING NUMBER */}
               <div className="hidden sm:flex absolute -top-7 -left-7 sm:-left-10 w-20 h-20 rounded-2xl bg-[#0072ce] text-white flex-col items-center justify-center shadow-xl rotate-[-8deg]">
 
-                <span className="text-2xl font-bold">
-                  01
-                </span>
-
+                <span className="text-2xl font-bold">01</span>
                 <span className="text-[9px] tracking-widest uppercase opacity-80">
                   Power
                 </span>
@@ -207,7 +199,7 @@ function Hero() {
         </div>
       </div>
 
-      {/* Bottom */}
+      {/* BOTTOM */}
       <div className="absolute bottom-0 left-0 right-0 h-10 bg-gradient-to-t from-gray-50/70 to-transparent pointer-events-none" />
 
     </section>

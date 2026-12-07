@@ -6,15 +6,16 @@
     "switchLanguage": "English"
   },
   "header": {
-    "home": "मुखपृष्ठ",
-    "about": "आमच्याबद्दल",
-    "products": "उत्पादने",
-    "contact": "संपर्क करा",
-    "dealer": "डीलर व्हा",
-    "gallery": "गॅलरी",
-    "becomeMember": "सदस्य व्हा",
-    "blog": "ब्लॉग"
-  },
+  "home": "मुखपृष्ठ",
+  "about": "आमच्याबद्दल",
+  "products": "उत्पादने",
+  "contact": "संपर्क करा",
+  "dealer": "डीलर व्हा",
+  "gallery": "गॅलरी",
+  "events": "कार्यक्रम",
+  "becomeMember": "सदस्य व्हा",
+  "blog": "ब्लॉग"
+},
   "footer": {
     "quickLinks": "लवकर दुवे",
     "contact": "संपर्क",

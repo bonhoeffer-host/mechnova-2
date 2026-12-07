@@ -5,16 +5,17 @@
     "urgentInquiry": "Para consultas urgentes, contáctenos en",
     "switchLanguage": "English"
   },
-  "header": {
-    "home": "Inicio",
-    "about": "Acerca de",
-    "products": "Productos",
-    "contact": "Contacto",
-    "dealer": "Ser Distribuidor",
-    "gallery": "Galería",
-    "becomeMember": "Ser Miembro",
-    "blog": "Blog"
-  },
+"header": {
+  "home": "Inicio",
+  "about": "Acerca de",
+  "products": "Productos",
+  "contact": "Contacto",
+  "dealer": "Ser Distribuidor",
+  "gallery": "Galería",
+  "events": "Eventos",
+  "becomeMember": "Ser Miembro",
+  "blog": "Blog"
+},
   "footer": {
     "quickLinks": "Enlaces Rápidos",
     "contact": "Contacto",
