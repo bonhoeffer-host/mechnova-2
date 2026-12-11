@@ -78,7 +78,7 @@ function Hero() {
             <div className="flex flex-col sm:flex-row gap-2 sm:gap-3 justify-center lg:justify-start mt-4 sm:mt-6">
 
               <Link
-                href="/dealer"
+                href="https://shop.mechnovamachines.in/products"
                 className="group inline-flex items-center justify-center gap-2 px-5 py-2.5 sm:px-7 sm:py-3.5 rounded-xl sm:rounded-2xl bg-[#0072ce] text-white text-xs sm:text-base font-bold shadow-[0_12px_30px_rgba(0,114,206,0.25)] hover:bg-[#005fae] hover:shadow-[0_18px_40px_rgba(0,114,206,0.32)] hover:-translate-y-1 transition-all duration-300"
               >
                 Get Started
