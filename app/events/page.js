@@ -70,19 +70,19 @@ const fairCategories = [
     slug: "rudrapur-fair",
     location: "Rudrapur, India",
     coverImage:
-      "https://bonhoeffermachines.com/en/public/events/webp/india-fair1.webp",
+      "https://images.bonhoeffer.in/public/events/webp/india-fair1.webp",
     imageCount: 10,
     images: [
-      "https://bonhoeffermachines.com/en/public/events/webp/india-fair1.webp",
-      "https://bonhoeffermachines.com/en/public/events/webp/india-fair2.webp",
-      "https://bonhoeffermachines.com/en/public/events/webp/india-fair3.webp",
-      "https://bonhoeffermachines.com/en/public/events/webp/india-fair4.webp",
-      "https://bonhoeffermachines.com/en/public/events/webp/india-fair5.webp",
-      "https://bonhoeffermachines.com/en/public/events/webp/india-fair6.webp",
-      "https://bonhoeffermachines.com/en/public/events/webp/india-fair7.webp",
-      "https://bonhoeffermachines.com/en/public/events/webp/india-fair8.webp",
-      "https://bonhoeffermachines.com/en/public/events/webp/india-fair9.webp",
-      "https://bonhoeffermachines.com/en/public/events/webp/india-fair10.webp",
+      "https://images.bonhoeffer.in/public/events/webp/india-fair1.webp",
+      "https://images.bonhoeffer.in/public/events/webp/india-fair2.webp",
+      "https://images.bonhoeffer.in/public/events/webp/india-fair3.webp",
+      "https://images.bonhoeffer.in/public/events/webp/india-fair4.webp",
+      "https://images.bonhoeffer.in/public/events/webp/india-fair5.webp",
+      "https://images.bonhoeffer.in/public/events/webp/india-fair6.webp",
+      "https://images.bonhoeffer.in/public/events/webp/india-fair7.webp",
+      "https://images.bonhoeffer.in/public/events/webp/india-fair8.webp",
+      "https://images.bonhoeffer.in/public/events/webp/india-fair9.webp",
+      "https://images.bonhoeffer.in/public/events/webp/india-fair10.webp",
     ],
   },
   {
@@ -90,15 +90,15 @@ const fairCategories = [
     slug: "coimbatore-fair",
     location: "Coimbatore, India",
     coverImage:
-      "https://bonhoeffermachines.com/en/public/events/webp/coimbatore-slider1.webp",
+      "https://images.bonhoeffer.in/public/events/webp/coimbatore-slider1.webp",
     imageCount: 6,
     images: [
-      "https://bonhoeffermachines.com/en/public/events/webp/coimbatore-slider1.webp",
-      "https://bonhoeffermachines.com/en/public/events/webp/coimbatore-slider2.webp",
-      "https://bonhoeffermachines.com/en/public/events/webp/coimbatore-slider3.webp",
-      "https://bonhoeffermachines.com/en/public/events/webp/coimbatore-slider4.webp",
-      "https://bonhoeffermachines.com/en/public/events/webp/coimbatore-slider5.webp",
-      "https://bonhoeffermachines.com/en/public/events/webp/coimbatore-slider7.webp",
+      "https://images.bonhoeffer.in/public/events/webp/coimbatore-slider1.webp",
+      "https://images.bonhoeffer.in/public/events/webp/coimbatore-slider2.webp",
+      "https://images.bonhoeffer.in/public/events/webp/coimbatore-slider3.webp",
+      "https://images.bonhoeffer.in/public/events/webp/coimbatore-slider4.webp",
+      "https://images.bonhoeffer.in/public/events/webp/coimbatore-slider5.webp",
+      "https://images.bonhoeffer.in/public/events/webp/coimbatore-slider7.webp",
     ],
   },
   {
@@ -106,15 +106,15 @@ const fairCategories = [
     slug: "pantnagar-fair",
     location: "Pantnagar, India",
     coverImage:
-      "https://bonhoeffermachines.com/en/public/events/webp/pantnagar-slider1.webp",
+      "https://images.bonhoeffer.in/public/events/webp/pantnagar-slider1.webp",
     imageCount: 6,
     images: [
-      "https://bonhoeffermachines.com/en/public/events/webp/pantnagar-slider1.webp",
-      "https://bonhoeffermachines.com/en/public/events/webp/pantnagar-slider2.webp",
-      "https://bonhoeffermachines.com/en/public/events/webp/pantnagar-slider3.webp",
-      "https://bonhoeffermachines.com/en/public/events/webp/pantnagar-slider4.webp",
-      "https://bonhoeffermachines.com/en/public/events/webp/pantnagar-slider5.webp",
-      "https://bonhoeffermachines.com/en/public/events/webp/pantnagar-slider6.webp",
+      "https://images.bonhoeffer.in/public/events/webp/pantnagar-slider1.webp",
+      "https://images.bonhoeffer.in/public/events/webp/pantnagar-slider2.webp",
+      "https://images.bonhoeffer.in/public/events/webp/pantnagar-slider3.webp",
+      "https://images.bonhoeffer.in/public/events/webp/pantnagar-slider4.webp",
+      "https://images.bonhoeffer.in/public/events/webp/pantnagar-slider5.webp",
+      "https://images.bonhoeffer.in/public/events/webp/pantnagar-slider6.webp",
     ],
   },
 ];
@@ -138,7 +138,7 @@ export default function EventsPage() {
         <section className="relative w-full overflow-hidden">
           <div className="relative h-[230px] w-full bg-[#07396b] sm:h-[310px] md:h-[370px] lg:h-[420px] xl:h-[450px]">
             <img
-              src="https://bonhoeffermachines.com/en/public/images/event-banner-india.webp"
+              src="https://images.bonhoeffer.in/public/images/event-banner-india.webp"
               alt="Mechnova Events and Exhibitions"
               className="absolute inset-0 h-full w-full object-cover object-center"
             />
