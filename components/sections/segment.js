@@ -12,31 +12,31 @@ function Segment() {
     {
       title: t("home.segments.gardeningForestry.title"),
       image: "/segment/brush-cutter-grass-cutting-machine.webp",
-      link: "/products/",
+      link: "https://shop.mechnovamachines.in/brush-cutter",
       desc: t("home.segments.gardeningForestry.description"),
     },
     {
       title: t("home.segments.fumigation.title"),
       image: "/segment/chainsaw.webp",
-      link: "/products/",
+      link: "https://shop.mechnovamachines.in/chainsaw",
       desc: t("home.segments.fumigation.description"),
     },
     {
       title: t("home.segments.diesel.title"),
       image: "/segment/petrol-water-pump.webp",
-      link: "/products/",
+      link: "https://shop.mechnovamachines.in/gasoline-water-pump",
       desc: t("home.segments.diesel.description"),
     },
     {
       title: t("home.segments.domestic.title"),
       image: "/segment/petrol-engine.webp",
-      link: "/products/",
+      link: "https://shop.mechnovamachines.in/gasoline-engine",
       desc: t("home.segments.domestic.description"),
     },
     {
       title: t("home.segments.agroIndustrial.title"),
       image: "/segment/power-weeder.webp",
-      link: "/products/",
+      link: "https://shop.mechnovamachines.in/power-weeder",
       desc: t("home.segments.agroIndustrial.description"),
     },
   ];
