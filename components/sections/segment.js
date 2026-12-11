@@ -240,7 +240,7 @@ function Segment() {
             </div>
 
             <Link
-              href="/products/"
+              href="https://shop.mechnovamachines.in/products"
               className="group inline-flex w-fit items-center gap-2 sm:gap-3 rounded-full bg-gray-900 px-4 sm:px-6 md:px-7 py-2.5 sm:py-3.5 text-[10px] sm:text-xs font-bold uppercase tracking-[0.12em] text-white transition-all hover:bg-gray-800"
             >
               View All Products
