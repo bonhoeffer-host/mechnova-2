@@ -26,7 +26,7 @@ function House() {
     {
       name: "Mechnova Machines",
       description: t("home.house.selfDivision"),
-      url: "https://mechnovamachines.com",
+      url: "https://shop.mechnovamachines.in/products",
       logo: "/logo.png",
       number: "03",
       accent: "from-blue-500 to-purple-600",
